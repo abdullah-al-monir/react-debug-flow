@@ -1,6 +1,6 @@
 {
   "name": "react-debug-flow",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A dev-only React hook that shows exactly why your component re-rendered, in plain English.",
   "keywords": [
     "react",
